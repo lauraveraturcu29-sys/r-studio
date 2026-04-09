@@ -1,0 +1,9 @@
+edad<-20
+estatura<-1.65
+peso<-60
+sexo<-"mujer"
+imc<-peso/estatura^2
+imc<-round(imc,2)
+paste(imcL,"KG/M")
+obesa<-TRUE
+valor1<-"mujer"
